@@ -74,7 +74,7 @@
 <div class="header">
   <div>
     <h1>📊 ROTH IRA — DAILY ALERT CHECK</h1>
-    <div style="font-size:12px;color:#555;margin-top:2px;">David · Auto-checks every 15 min while the market is open, plus 4:05 PM ET · Updated December 03, 2026 10:55 PM — auto-updated from Yahoo CSV</div>
+    <div style="font-size:12px;color:#555;margin-top:2px;">David · Auto-checks every 15 min while the market is open, plus 4:05 PM ET · Updated December 04, 2026 04:10 PM — auto-updated from Yahoo CSV</div>
   </div>
   <div class="clock">
     <div class="time" id="clock">--:--:--</div>
@@ -137,7 +137,7 @@
   </table>
 
   <div class="alert-rules">
-    <div class="section-title" style="margin-top:0">Alert Reference Levels — Updated December 03, 2026 10:55 PM — auto-updated from Yahoo CSV</div>
+    <div class="section-title" style="margin-top:0">Alert Reference Levels — Updated December 04, 2026 04:10 PM — auto-updated from Yahoo CSV</div>
     <div class="rules-grid">
       <div class="rule-card">
         <div class="rule-ticker">AVGO ✅</div>
@@ -188,7 +188,7 @@
         <div class="rule-line"><span>Shares held</span><span class="rule-val">12.494616</span></div>
       </div>
     </div>
-    <div id="sgov-line" style="margin-top:10px;font-size:11px;color:#555;">Trim proceeds → park in SGOV immediately. Re-entry from SGOV when retrace levels hit. SGOV (master ledger): 10.8492 sh ($1,089.69 @ $100.44). Reserve: $1,044.09 (funds 10%-drop DCA doublings/triples and future re-entry earmarks — Fable v2). Re-entry earmarks in SGOV: $46.19 (MSFT@$420) = $46.19. Unearmarked buffer: ~$-0.59. IRA cash $1.11 (Yahoo CSV 2026-12-03). Updated December 03, 2026 10:55 PM — auto-updated from Yahoo CSV</div>
+    <div id="sgov-line" style="margin-top:10px;font-size:11px;color:#555;">Trim proceeds → park in SGOV immediately. Re-entry from SGOV when retrace levels hit. SGOV (master ledger): 10.8492 sh ($1,089.91 @ $100.46). Reserve: $1,044.09 (funds 10%-drop DCA doublings/triples and future re-entry earmarks — Fable v2). Re-entry earmarks in SGOV: $46.19 (MSFT@$420) = $46.19. Unearmarked buffer: ~$-0.37. IRA cash $1.25 (Yahoo CSV 2026-12-04). ⚠️ LEDGER ≠ ROBINHOOD — AVGO: Robinhood 14.5324 sh vs ledger 14.4631 sh; GOOG: Robinhood 12.6898 sh vs ledger 12.5694 sh; MSFT: Robinhood 2.9867 sh vs ledger 2.95106 sh; NVDA: Robinhood 23.5152 sh vs ledger 23.2783 sh; TSM: Robinhood 12.5555 sh vs ledger 12.4946 sh. The ledger is used; log the missing trade(s) in the ledger. Updated December 04, 2026 04:10 PM — auto-updated from Yahoo CSV</div>
   </div>
 
   <div class="last-updated" id="last-updated"></div>
@@ -196,11 +196,11 @@
 
 <script>
 const POSITIONS = [
-  { ticker:'AVGO', name:'Broadcom',   avgCost:344.66, sell:9999,   reentry:null, dca:297, trimShares:1.085, shares:14.463131, trimDone:true, trimDate:'2026-06-01 @ $454.49', nextTrim:568, nextTrimShares:1.085, dcaDone10pct:true, dcaDate:'2026-11-06 @ $295.27 ($22)', dca2:265.74},
-  { ticker:'GOOG', name:'Alphabet',   avgCost:319.23, sell:408.72,   reentry:null, dca:268, trimShares:0.628, shares:12.569422 },
-  { ticker:'MSFT', name:'Microsoft',   avgCost:470.4, sell:9999,   reentry:420, dca:368, trimShares:0.111, shares:2.951056, trimDone:true, trimDate:'2026-08-04 @ $496.70', nextTrim:615, nextTrimShares:0.111, dcaDone10pct:true, dcaDate:'2026-06-22 @ $367.46 ($36)', dca2:317},
-  { ticker:'NVDA', name:'NVIDIA',   avgCost:163.37, sell:9999,   reentry:null, dca:158, trimShares:2.037, shares:23.278329, trimDone:true, trimDate:'2026-05-08 @ $216.01', nextTrim:260, nextTrimShares:2.037},
-  { ticker:'TSM', name:'Taiwan Semi',   avgCost:340.23, sell:9999,   reentry:null, dca:315, trimShares:0.937, shares:12.494616, trimDone:true, trimDate:'2026-05-06 @ $416.78', nextTrim:540, nextTrimShares:0.937},
+  { ticker:'AVGO', name:'Broadcom',   avgCost:344.53, sell:9999,   reentry:null, dca:297, trimShares:1.085, shares:14.463131, trimDone:true, trimDate:'2026-06-01 @ $454.49', nextTrim:568, nextTrimShares:1.085, dcaDone10pct:true, dcaDate:'2026-11-06 @ $295.27 ($22)', dca2:265.74},
+  { ticker:'GOOG', name:'Alphabet',   avgCost:318.88, sell:408.72,   reentry:null, dca:268, trimShares:0.628, shares:12.569422 },
+  { ticker:'MSFT', name:'Microsoft',   avgCost:470.15, sell:9999,   reentry:420, dca:368, trimShares:0.111, shares:2.951056, trimDone:true, trimDate:'2026-08-04 @ $496.70', nextTrim:615, nextTrimShares:0.111, dcaDone10pct:true, dcaDate:'2026-06-22 @ $367.46 ($36)', dca2:317},
+  { ticker:'NVDA', name:'NVIDIA',   avgCost:163.12, sell:9999,   reentry:null, dca:158, trimShares:2.037, shares:23.278329, trimDone:true, trimDate:'2026-05-08 @ $216.01', nextTrim:260, nextTrimShares:2.037},
+  { ticker:'TSM', name:'Taiwan Semi',   avgCost:340.33, sell:9999,   reentry:null, dca:315, trimShares:0.937, shares:12.494616, trimDone:true, trimDate:'2026-05-06 @ $416.78', nextTrim:540, nextTrimShares:0.937},
 ];
 ;
 
